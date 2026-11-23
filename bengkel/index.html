@@ -264,6 +264,13 @@ h2{font-size:34px}
 .addon b{display:block;font-size:15px;font-weight:600}
 .addon span{font-size:13px;color:var(--muted2)}
 .addon strong{flex:none;font-size:16px;color:var(--gold);text-align:right}
+.monthly{position:relative;margin-top:28px;padding:24px 20px;border-radius:16px;background:linear-gradient(180deg,rgba(227,192,111,.07),rgba(227,192,111,.02));border:1px solid rgba(227,192,111,.22)}
+.monthly h3{font-family:'Playfair Display',Georgia,serif;font-size:22px;font-weight:700;line-height:1.25}
+.monthly>p{margin-top:6px;font-size:14px;color:var(--muted2)}
+.monthly ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
+.monthly li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-size:15px;line-height:1.45}
+.monthly li svg{margin-top:2px;color:var(--gold)}
+.monthly li span{display:block;font-size:13px;color:var(--muted2)}
 .fine{position:relative;margin-top:24px;font-size:13px;line-height:1.5;color:#8C97AD}
 
 /* faq */
@@ -442,6 +449,9 @@ details p{padding:0 20px 22px;font-size:15px;line-height:1.65;color:#C9D1E0}
   .addon b{font-size:16px}
   .addon span{font-size:14px}
   .addon strong{font-size:18px}
+  .monthly{padding:32px 36px;margin-top:36px}
+  .monthly h3{font-size:26px}
+  .monthly ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px}
   .fine{margin-top:28px;text-align:center;font-size:14px}
 
   .faq{padding-bottom:100px}
@@ -707,7 +717,7 @@ details p{padding:0 20px 22px;font-size:15px;line-height:1.65;color:#C9D1E0}
     <div class="sec-head center">
       <div class="eyebrow">Pakej</div>
       <h2>Pilih Pakej Ikut Saiz Bengkel</h2>
-      <p class="lead">Bayaran setup sekali, dan bulanan untuk hosting, maintenance dan support.</p>
+      <p class="lead">Bayaran setup sekali, dan bulanan untuk jaga sistem supaya booking tak terputus.</p>
     </div>
     <div class="promo">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E3C06F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H8a2.5 2.5 0 1 1 0-5c3 0 4 5 4 5zM12 7h4a2.5 2.5 0 1 0 0-5c-3 0-4 5-4 5z"/></svg>
@@ -777,6 +787,18 @@ details p{padding:0 20px 22px;font-size:15px;line-height:1.65;color:#C9D1E0}
       <div class="addon"><div><b>Reminder auto penuh</b><span>WhatsApp API, tanpa perlu tekan</span></div><strong>Ikut sebut harga</strong></div>
       <div class="addon"><div><b>Hosting &amp; maintenance</b><span>Wajib · server, keselamatan &amp; update</span></div><strong>RM49–199/bulan</strong></div>
     </div>
+    <div class="monthly">
+      <h3>Apa bengkel dapat dengan bayaran bulanan?</h3>
+      <p>Bukan sekadar hosting. Kami jaga sistem supaya booking tak terputus.</p>
+      <ul>
+        <li><svg width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg><div>Website &amp; booking sentiasa hidup<span>Hosting, domain disambung, keselamatan &amp; update teknikal</span></div></li>
+        <li><svg width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg><div>Sistem dipantau<span>Kalau booking tak masuk atau dashboard bermasalah, kami betulkan</span></div></li>
+        <li><svg width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg><div>Update bila anda minta<span>Tukar harga, servis, slot, waktu operasi &amp; hari cuti</span></div></li>
+        <li><svg width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg><div>Support WhatsApp<span>Terus dengan orang yang bina sistem anda, bukan call centre</span></div></li>
+        <li><svg width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg><div>Bantuan kerani baru<span>Tunjuk cara guna dashboard bila staf bertukar</span></div></li>
+        <li><svg width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg><div>Data milik bengkel<span>Kalau berhenti langgan, Sheet &amp; senarai customer kekal milik anda</span></div></li>
+      </ul>
+    </div>
     <p class="fine">Kontrak minimum 6 bulan untuk bayaran bulanan. Offer pengasas tertakluk syarat: website boleh dijadikan portfolio dan client beri testimoni.</p>
   </div>
 </section>
@@ -809,11 +831,11 @@ details p{padding:0 20px 22px;font-size:15px;line-height:1.65;color:#C9D1E0}
       </details>
       <details>
         <summary>Bayaran bulanan tu untuk apa?<svg class="plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A9B3C7" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-        <p>Hosting, maintenance, update harga/servis/slot, dan support WhatsApp.</p>
+        <p>Website sentiasa hidup, sistem booking dipantau dan dibetulkan kalau ada masalah, update harga/servis/slot bila diminta, bantuan bila kerani bertukar, dan support WhatsApp terus dengan kami.</p>
       </details>
       <details>
         <summary>Data booking milik siapa?<svg class="plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A9B3C7" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-        <p>Milik bengkel anda. Semua disimpan dalam Google Sheet akaun bengkel sendiri.</p>
+        <p>Milik bengkel anda. Semua disimpan dalam Google Sheet akaun bengkel sendiri, dan dashboard dilindungi PIN. Borang booking ada notis privasi untuk customer. Kalau berhenti langgan, Sheet dan senarai customer kekal milik anda.</p>
       </details>
       <details>
         <summary>Reminder tu hantar sendiri ke?<svg class="plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A9B3C7" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
